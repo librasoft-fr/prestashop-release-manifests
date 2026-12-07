@@ -2720,8 +2720,28 @@
     "size": 1517899,
     "sha256": "e4d603839ab3ad65951d65f6befb8703f2edc7f4f60395d1a523c3bd328c2eaa"
    }
+  },
+  {
+   "ref": "9.2.1-classic-6.1",
+   "ps_version": "9.2.1",
+   "edition": "classic",
+   "published_at": "2026-11-09T12:26:20.404Z",
+   "upstream_url": "https://assets.prestashop3.com/dst/edition/corporate/9.2.1-6.1/prestashop_edition_classic_version_9.2.1-6.1.zip",
+   "file_count": 45234,
+   "zip": {
+    "name": "prestashop-9.2.1-classic-6.1.zip",
+    "url": "https://github.com/librasoft-fr/prestashop-release-manifests/releases/download/9.2.1-classic-6.1/prestashop-9.2.1-classic-6.1.zip",
+    "size": 135227025,
+    "sha256": "eb9d701e11baa5bf13f7afbd9179ef8653d6a99e50713cbf4ba85b73910c289b"
+   },
+   "manifest": {
+    "name": "manifest-9.2.1-classic-6.1.json.gz",
+    "url": "https://github.com/librasoft-fr/prestashop-release-manifests/releases/download/9.2.1-classic-6.1/manifest-9.2.1-classic-6.1.json.gz",
+    "size": 1536755,
+    "sha256": "167c7c14ed50a73660d47be60fb4f885f8be6abad3ea152f776217fae10956f5"
+   }
   }
  ],
  "repository": "librasoft-fr/prestashop-release-manifests",
- "updated_at": "2026-12-07T21:18:41Z"
+ "updated_at": "2026-12-07T21:20:34Z"
 }
