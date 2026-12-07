@@ -43,9 +43,14 @@ def open_shop_archive(zip_path, tmpdir):
             shutil.copyfileobj(src, dst, CHUNK)
         outer.close()
         return zipfile.ZipFile(inner_path), ""
-    if any(n.startswith("prestashop/") for n in names):
+    if any(norm(n).startswith("prestashop/") for n in names):
         return outer, "prestashop/"
     raise SystemExit("unknown release layout: %s" % zip_path)
+
+
+def norm(name):
+    """Normalize a zip entry name (some releases contain "prestashop//x")."""
+    return re.sub(r"/+", "/", name.replace("\\", "/"))
 
 
 def detect_version(zf, prefix):
@@ -55,10 +60,10 @@ def detect_version(zf, prefix):
         ("src/Core/Version.php", r"const VERSION\s*=\s*['\"]([^'\"]+)"),
         ("app/AppKernel.php", r"const VERSION\s*=\s*['\"]([^'\"]+)"),
     ]
-    names = set(zf.namelist())
+    names = {norm(n): n for n in zf.namelist()}
     for path, rx in candidates:
         if prefix + path in names:
-            m = re.search(rx, zf.read(prefix + path).decode("utf-8", "replace"))
+            m = re.search(rx, zf.read(names[prefix + path]).decode("utf-8", "replace"))
             if m:
                 return m.group(1)
     return None
@@ -70,10 +75,10 @@ def build(zip_path, ref=None, edition=None, source_url=None):
         zf, prefix = open_shop_archive(zip_path, tmpdir)
         files = {}
         for info in zf.infolist():
-            name = info.filename
+            name = norm(info.filename)
             if name.endswith("/") or not name.startswith(prefix):
                 continue
-            rel = name[len(prefix):]
+            rel = name[len(prefix):].lstrip("/")
             if not rel:
                 continue
             h = hashlib.sha1()
