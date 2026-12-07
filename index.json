@@ -2,6 +2,26 @@
  "format": 1,
  "refs": [
   {
+   "ref": "1.6.1.6",
+   "ps_version": "1.6.1.6",
+   "edition": "community",
+   "published_at": "2016-06-15T16:49:50Z",
+   "upstream_url": "https://github.com/PrestaShop/PrestaShop/releases/download/1.6.1.6/prestashop_1.6.1.6.zip",
+   "file_count": 7672,
+   "zip": {
+    "name": "prestashop-1.6.1.6.zip",
+    "url": "https://github.com/librasoft-fr/prestashop-release-manifests/releases/download/1.6.1.6/prestashop-1.6.1.6.zip",
+    "size": 21529488,
+    "sha256": "ba82383447c103801419d58f7c2dbc6d3ab43797f019a30ab2058bd5528b6e9d"
+   },
+   "manifest": {
+    "name": "manifest-1.6.1.6.json.gz",
+    "url": "https://github.com/librasoft-fr/prestashop-release-manifests/releases/download/1.6.1.6/manifest-1.6.1.6.json.gz",
+    "size": 214167,
+    "sha256": "105058cd6175a4e97e886138d29fe9e837c0f0e83e961ca658a377b5a5a77959"
+   }
+  },
+  {
    "ref": "1.6.1.7",
    "ps_version": "1.6.1.7",
    "edition": "community",
@@ -20,8 +40,888 @@
     "size": 214306,
     "sha256": "581003c514745567271b669d193a9168cb46be3df523079a743b188e804b5bb3"
    }
+  },
+  {
+   "ref": "1.6.1.8",
+   "ps_version": "1.6.1.8",
+   "edition": "community",
+   "published_at": "2016-10-25T15:15:45Z",
+   "upstream_url": "https://github.com/PrestaShop/PrestaShop/releases/download/1.6.1.8/prestashop_1.6.1.8.zip",
+   "file_count": 7336,
+   "zip": {
+    "name": "prestashop-1.6.1.8.zip",
+    "url": "https://github.com/librasoft-fr/prestashop-release-manifests/releases/download/1.6.1.8/prestashop-1.6.1.8.zip",
+    "size": 21351516,
+    "sha256": "9be005ef314281db6b6445c4f58e46876ecfcd86631984b6f71b794687703755"
+   },
+   "manifest": {
+    "name": "manifest-1.6.1.8.json.gz",
+    "url": "https://github.com/librasoft-fr/prestashop-release-manifests/releases/download/1.6.1.8/manifest-1.6.1.8.json.gz",
+    "size": 202890,
+    "sha256": "53057c51b36e69d8d8b7138a44f44a41ab606ca33423d8679cc31865c8636943"
+   }
+  },
+  {
+   "ref": "1.6.1.9",
+   "ps_version": "1.6.1.9",
+   "edition": "community",
+   "published_at": "2016-11-08T17:02:25Z",
+   "upstream_url": "https://github.com/PrestaShop/PrestaShop/releases/download/1.6.1.9/prestashop_1.6.1.9.zip",
+   "file_count": 7336,
+   "zip": {
+    "name": "prestashop-1.6.1.9.zip",
+    "url": "https://github.com/librasoft-fr/prestashop-release-manifests/releases/download/1.6.1.9/prestashop-1.6.1.9.zip",
+    "size": 21352653,
+    "sha256": "f88ee22ba5f9a5c5e244f2987837ff25957bc29450a7a486085f8aa1e8bd5ab1"
+   },
+   "manifest": {
+    "name": "manifest-1.6.1.9.json.gz",
+    "url": "https://github.com/librasoft-fr/prestashop-release-manifests/releases/download/1.6.1.9/manifest-1.6.1.9.json.gz",
+    "size": 202894,
+    "sha256": "c8825d273e9e4c63b1ea951641ac29e49d92143373125a76fd09617f3dd53ad2"
+   }
+  },
+  {
+   "ref": "1.6.1.10",
+   "ps_version": "1.6.1.10",
+   "edition": "community",
+   "published_at": "2016-12-01T17:07:16Z",
+   "upstream_url": "https://github.com/PrestaShop/PrestaShop/releases/download/1.6.1.10/prestashop_1.6.1.10.zip",
+   "file_count": 7336,
+   "zip": {
+    "name": "prestashop-1.6.1.10.zip",
+    "url": "https://github.com/librasoft-fr/prestashop-release-manifests/releases/download/1.6.1.10/prestashop-1.6.1.10.zip",
+    "size": 21352881,
+    "sha256": "982b45c01b68a630438b18b9696bda241d851aa98cd1551514a08efde4c28481"
+   },
+   "manifest": {
+    "name": "manifest-1.6.1.10.json.gz",
+    "url": "https://github.com/librasoft-fr/prestashop-release-manifests/releases/download/1.6.1.10/manifest-1.6.1.10.json.gz",
+    "size": 202915,
+    "sha256": "b529772413c7e3afe556f49e6fa3957ca9c5208f5220bd9d25dfd316dcb0d5b3"
+   }
+  },
+  {
+   "ref": "1.6.1.11",
+   "ps_version": "1.6.1.11",
+   "edition": "community",
+   "published_at": "2017-01-16T15:16:25Z",
+   "upstream_url": "https://github.com/PrestaShop/PrestaShop/releases/download/1.6.1.11/prestashop_1.6.1.11.zip",
+   "file_count": 7338,
+   "zip": {
+    "name": "prestashop-1.6.1.11.zip",
+    "url": "https://github.com/librasoft-fr/prestashop-release-manifests/releases/download/1.6.1.11/prestashop-1.6.1.11.zip",
+    "size": 21357540,
+    "sha256": "b1faa6c1eef4163273647f8720b55a6e46e030db00d2ee6be6fe185443dfcfc2"
+   },
+   "manifest": {
+    "name": "manifest-1.6.1.11.json.gz",
+    "url": "https://github.com/librasoft-fr/prestashop-release-manifests/releases/download/1.6.1.11/manifest-1.6.1.11.json.gz",
+    "size": 202989,
+    "sha256": "44b8a9249d90d268654f94ceba5bd755e7d6bf6d870e44d3755b6d481a24e6b0"
+   }
+  },
+  {
+   "ref": "1.6.1.12",
+   "ps_version": "1.6.1.12",
+   "edition": "community",
+   "published_at": "2017-03-23T09:45:30Z",
+   "upstream_url": "https://github.com/PrestaShop/PrestaShop/releases/download/1.6.1.12/prestashop_1.6.1.12.zip",
+   "file_count": 7338,
+   "zip": {
+    "name": "prestashop-1.6.1.12.zip",
+    "url": "https://github.com/librasoft-fr/prestashop-release-manifests/releases/download/1.6.1.12/prestashop-1.6.1.12.zip",
+    "size": 21373853,
+    "sha256": "541164381f068861be9cca1be2441dc6696347378f5339a7ec4c90051ef64e85"
+   },
+   "manifest": {
+    "name": "manifest-1.6.1.12.json.gz",
+    "url": "https://github.com/librasoft-fr/prestashop-release-manifests/releases/download/1.6.1.12/manifest-1.6.1.12.json.gz",
+    "size": 202910,
+    "sha256": "0b316d183f1e45823c4b77975b1edc173097f574d061739e45367d2ec5622e93"
+   }
+  },
+  {
+   "ref": "1.6.1.13",
+   "ps_version": "1.6.1.13",
+   "edition": "community",
+   "published_at": "2017-04-25T09:21:35Z",
+   "upstream_url": "https://github.com/PrestaShop/PrestaShop/releases/download/1.6.1.13/prestashop_1.6.1.13.zip",
+   "file_count": 7339,
+   "zip": {
+    "name": "prestashop-1.6.1.13.zip",
+    "url": "https://github.com/librasoft-fr/prestashop-release-manifests/releases/download/1.6.1.13/prestashop-1.6.1.13.zip",
+    "size": 21376992,
+    "sha256": "d0a07423e28cf7285dab6404c9047544c01b37eecc3c7a5c57f806fe9e84b969"
+   },
+   "manifest": {
+    "name": "manifest-1.6.1.13.json.gz",
+    "url": "https://github.com/librasoft-fr/prestashop-release-manifests/releases/download/1.6.1.13/manifest-1.6.1.13.json.gz",
+    "size": 202947,
+    "sha256": "e2013890b5f4dca95d52f7def817ca31c1deefff69da60506154215ceb693237"
+   }
+  },
+  {
+   "ref": "1.6.1.14",
+   "ps_version": "1.6.1.14",
+   "edition": "community",
+   "published_at": "2017-06-05T13:46:44Z",
+   "upstream_url": "https://github.com/PrestaShop/PrestaShop/releases/download/1.6.1.14/prestashop_1.6.1.14.zip",
+   "file_count": 7340,
+   "zip": {
+    "name": "prestashop-1.6.1.14.zip",
+    "url": "https://github.com/librasoft-fr/prestashop-release-manifests/releases/download/1.6.1.14/prestashop-1.6.1.14.zip",
+    "size": 21378059,
+    "sha256": "336a304ac1e35ba3fe0d16cb2b917d84ab028fa1667cbb3f68dab51409755813"
+   },
+   "manifest": {
+    "name": "manifest-1.6.1.14.json.gz",
+    "url": "https://github.com/librasoft-fr/prestashop-release-manifests/releases/download/1.6.1.14/manifest-1.6.1.14.json.gz",
+    "size": 202982,
+    "sha256": "5813d9a945a4aef6e9b11bf085b5620913f784025f098fdc1a5c3502b453223d"
+   }
+  },
+  {
+   "ref": "1.6.1.15",
+   "ps_version": "1.6.1.15",
+   "edition": "community",
+   "published_at": "2017-06-28T08:07:35Z",
+   "upstream_url": "https://github.com/PrestaShop/PrestaShop/releases/download/1.6.1.15/prestashop_1.6.1.15.zip",
+   "file_count": 7340,
+   "zip": {
+    "name": "prestashop-1.6.1.15.zip",
+    "url": "https://github.com/librasoft-fr/prestashop-release-manifests/releases/download/1.6.1.15/prestashop-1.6.1.15.zip",
+    "size": 21375712,
+    "sha256": "37b0c7948d222f7fffdb55220ec73a80b173cc42f48b6a07ed3a4b1f7a7be5a2"
+   },
+   "manifest": {
+    "name": "manifest-1.6.1.15.json.gz",
+    "url": "https://github.com/librasoft-fr/prestashop-release-manifests/releases/download/1.6.1.15/manifest-1.6.1.15.json.gz",
+    "size": 202977,
+    "sha256": "16cbc16ca6e54cfb3a7c6909c65ce2be9e228a993284fc8cbcb66f8c231991b4"
+   }
+  },
+  {
+   "ref": "1.6.1.16",
+   "ps_version": "1.6.1.16",
+   "edition": "community",
+   "published_at": "2017-08-01T09:35:35Z",
+   "upstream_url": "https://github.com/PrestaShop/PrestaShop/releases/download/1.6.1.16/prestashop_1.6.1.16.zip",
+   "file_count": 7340,
+   "zip": {
+    "name": "prestashop-1.6.1.16.zip",
+    "url": "https://github.com/librasoft-fr/prestashop-release-manifests/releases/download/1.6.1.16/prestashop-1.6.1.16.zip",
+    "size": 21379476,
+    "sha256": "75539f30f1038204818671d9a60e697e6ecafb80c4312d9f2577c1d9ee7f4acf"
+   },
+   "manifest": {
+    "name": "manifest-1.6.1.16.json.gz",
+    "url": "https://github.com/librasoft-fr/prestashop-release-manifests/releases/download/1.6.1.16/manifest-1.6.1.16.json.gz",
+    "size": 202983,
+    "sha256": "fe9614aec19d28918fe1b157d4aa7a84a8ec58bf26c8f03242b702e7fbdfb0ed"
+   }
+  },
+  {
+   "ref": "1.6.1.17",
+   "ps_version": "1.6.1.17",
+   "edition": "community",
+   "published_at": "2017-09-07T13:44:21Z",
+   "upstream_url": "https://github.com/PrestaShop/PrestaShop/releases/download/1.6.1.17/prestashop_1.6.1.17.zip",
+   "file_count": 7341,
+   "zip": {
+    "name": "prestashop-1.6.1.17.zip",
+    "url": "https://github.com/librasoft-fr/prestashop-release-manifests/releases/download/1.6.1.17/prestashop-1.6.1.17.zip",
+    "size": 21383926,
+    "sha256": "7b949996a61e60fea3bd74f2ecbd0ca7ee9cf5a93c943709678dd8946b57cc33"
+   },
+   "manifest": {
+    "name": "manifest-1.6.1.17.json.gz",
+    "url": "https://github.com/librasoft-fr/prestashop-release-manifests/releases/download/1.6.1.17/manifest-1.6.1.17.json.gz",
+    "size": 203020,
+    "sha256": "ccae223e6c392f0eade872066807c0afb40fa66a27ecf20ae0b21bbed2d012b6"
+   }
+  },
+  {
+   "ref": "1.6.1.18",
+   "ps_version": "1.6.1.18",
+   "edition": "community",
+   "published_at": "2018-02-05T16:17:48Z",
+   "upstream_url": "https://github.com/PrestaShop/PrestaShop/releases/download/1.6.1.18/prestashop_1.6.1.18.zip",
+   "file_count": 7341,
+   "zip": {
+    "name": "prestashop-1.6.1.18.zip",
+    "url": "https://github.com/librasoft-fr/prestashop-release-manifests/releases/download/1.6.1.18/prestashop-1.6.1.18.zip",
+    "size": 21384777,
+    "sha256": "921e64017ade6fbb17ab40b3773eb820f7f3cda0cd297d0d95afbc50994c9056"
+   },
+   "manifest": {
+    "name": "manifest-1.6.1.18.json.gz",
+    "url": "https://github.com/librasoft-fr/prestashop-release-manifests/releases/download/1.6.1.18/manifest-1.6.1.18.json.gz",
+    "size": 202495,
+    "sha256": "2acf219daa07f2a33b5e63814e043b9eb4fd56994d5d0eca0c187cb9919598bb"
+   }
+  },
+  {
+   "ref": "1.6.1.19",
+   "ps_version": "1.6.1.19",
+   "edition": "community",
+   "published_at": "2018-05-28T08:24:43Z",
+   "upstream_url": "https://github.com/PrestaShop/PrestaShop/releases/download/1.6.1.19/prestashop_1.6.1.19.zip",
+   "file_count": 7342,
+   "zip": {
+    "name": "prestashop-1.6.1.19.zip",
+    "url": "https://github.com/librasoft-fr/prestashop-release-manifests/releases/download/1.6.1.19/prestashop-1.6.1.19.zip",
+    "size": 21386505,
+    "sha256": "edb17992fd194bd5b37d33619a9084e26e8ddb57be7fb6522417cdaa6de9f648"
+   },
+   "manifest": {
+    "name": "manifest-1.6.1.19.json.gz",
+    "url": "https://github.com/librasoft-fr/prestashop-release-manifests/releases/download/1.6.1.19/manifest-1.6.1.19.json.gz",
+    "size": 202527,
+    "sha256": "288fc44c56b1a3f94d0028cde782009dc5db72c593e1d8206f8d3b01a42e2f79"
+   }
+  },
+  {
+   "ref": "1.6.1.20",
+   "ps_version": "1.6.1.20",
+   "edition": "community",
+   "published_at": "2018-06-28T13:35:17Z",
+   "upstream_url": "https://github.com/PrestaShop/PrestaShop/releases/download/1.6.1.20/prestashop_1.6.1.20.zip",
+   "file_count": 7342,
+   "zip": {
+    "name": "prestashop-1.6.1.20.zip",
+    "url": "https://github.com/librasoft-fr/prestashop-release-manifests/releases/download/1.6.1.20/prestashop-1.6.1.20.zip",
+    "size": 21386946,
+    "sha256": "dd7922504bf4cbb5b5b3573386c3f9e17d2d4b87fcdea91f0699c84d52e97fc1"
+   },
+   "manifest": {
+    "name": "manifest-1.6.1.20.json.gz",
+    "url": "https://github.com/librasoft-fr/prestashop-release-manifests/releases/download/1.6.1.20/manifest-1.6.1.20.json.gz",
+    "size": 202528,
+    "sha256": "85ff44607efb82f7c02464a0a5135afd94a64c6f04efdc6a86736840521e38a5"
+   }
+  },
+  {
+   "ref": "1.6.1.21",
+   "ps_version": "1.6.1.21",
+   "edition": "community",
+   "published_at": "2018-10-03T09:36:40Z",
+   "upstream_url": "https://github.com/PrestaShop/PrestaShop/releases/download/1.6.1.21/prestashop_1.6.1.21.zip",
+   "file_count": 7343,
+   "zip": {
+    "name": "prestashop-1.6.1.21.zip",
+    "url": "https://github.com/librasoft-fr/prestashop-release-manifests/releases/download/1.6.1.21/prestashop-1.6.1.21.zip",
+    "size": 21530423,
+    "sha256": "2eb75f1131e7b3c15a4c05ca61ba48b8df8569d62163a0dc0edc300644874144"
+   },
+   "manifest": {
+    "name": "manifest-1.6.1.21.json.gz",
+    "url": "https://github.com/librasoft-fr/prestashop-release-manifests/releases/download/1.6.1.21/manifest-1.6.1.21.json.gz",
+    "size": 202570,
+    "sha256": "5e101a98cc9c96ff8344717bf84993637616a36848b9700bfe628f865cb181c3"
+   }
+  },
+  {
+   "ref": "1.6.1.22",
+   "ps_version": "1.6.1.22",
+   "edition": "community",
+   "published_at": "2018-10-10T09:12:04Z",
+   "upstream_url": "https://github.com/PrestaShop/PrestaShop/releases/download/1.6.1.22/prestashop_1.6.1.22.zip",
+   "file_count": 7343,
+   "zip": {
+    "name": "prestashop-1.6.1.22.zip",
+    "url": "https://github.com/librasoft-fr/prestashop-release-manifests/releases/download/1.6.1.22/prestashop-1.6.1.22.zip",
+    "size": 21530367,
+    "sha256": "80813d54905f4f07792d1bb5b16e3dbc7290f58799b45946e6abc08b2742d34e"
+   },
+   "manifest": {
+    "name": "manifest-1.6.1.22.json.gz",
+    "url": "https://github.com/librasoft-fr/prestashop-release-manifests/releases/download/1.6.1.22/manifest-1.6.1.22.json.gz",
+    "size": 202562,
+    "sha256": "397195c35b6be5d16571e569807ae3f7ad7928ee58ce9ca5c854f36300295f98"
+   }
+  },
+  {
+   "ref": "1.6.1.23",
+   "ps_version": "1.6.1.23",
+   "edition": "community",
+   "published_at": "2018-11-07T13:24:11Z",
+   "upstream_url": "https://github.com/PrestaShop/PrestaShop/releases/download/1.6.1.23/prestashop_1.6.1.23.zip",
+   "file_count": 7343,
+   "zip": {
+    "name": "prestashop-1.6.1.23.zip",
+    "url": "https://github.com/librasoft-fr/prestashop-release-manifests/releases/download/1.6.1.23/prestashop-1.6.1.23.zip",
+    "size": 21528008,
+    "sha256": "1c7cc6622c45a73466af7d5c7e071ba6c9574c2cbe24c457b7b06b77ef8e1616"
+   },
+   "manifest": {
+    "name": "manifest-1.6.1.23.json.gz",
+    "url": "https://github.com/librasoft-fr/prestashop-release-manifests/releases/download/1.6.1.23/manifest-1.6.1.23.json.gz",
+    "size": 202566,
+    "sha256": "f02bc90a1bc56e7b643cc4890b74c12000c698d971fafb365c22f0f835198ffd"
+   }
+  },
+  {
+   "ref": "1.6.1.24",
+   "ps_version": "1.6.1.24",
+   "edition": "community",
+   "published_at": "2019-05-02T12:52:48Z",
+   "upstream_url": "https://github.com/PrestaShop/PrestaShop/releases/download/1.6.1.24/prestashop_1.6.1.24.zip",
+   "file_count": 7343,
+   "zip": {
+    "name": "prestashop-1.6.1.24.zip",
+    "url": "https://github.com/librasoft-fr/prestashop-release-manifests/releases/download/1.6.1.24/prestashop-1.6.1.24.zip",
+    "size": 21531453,
+    "sha256": "4d8991fbad38766baee66793b52f586e48eadc79d68c0a5fc81830bdb38bb00e"
+   },
+   "manifest": {
+    "name": "manifest-1.6.1.24.json.gz",
+    "url": "https://github.com/librasoft-fr/prestashop-release-manifests/releases/download/1.6.1.24/manifest-1.6.1.24.json.gz",
+    "size": 202564,
+    "sha256": "1c59c2e38df00a6fa99d5ab7d6d2872697b16e52d99da772f78d2a7cebe82cf7"
+   }
+  },
+  {
+   "ref": "1.7.0.0",
+   "ps_version": "1.7.0.0",
+   "edition": "community",
+   "published_at": "2016-11-08T10:37:09Z",
+   "upstream_url": "https://github.com/PrestaShop/PrestaShop/releases/download/1.7.0.0/prestashop_1.7.0.0.zip",
+   "file_count": 17480,
+   "zip": {
+    "name": "prestashop-1.7.0.0.zip",
+    "url": "https://github.com/librasoft-fr/prestashop-release-manifests/releases/download/1.7.0.0/prestashop-1.7.0.0.zip",
+    "size": 59362409,
+    "sha256": "1ed57800ed264373620df71bc75faefd47126dde53d38c937c7c352ba94eea93"
+   },
+   "manifest": {
+    "name": "manifest-1.7.0.0.json.gz",
+    "url": "https://github.com/librasoft-fr/prestashop-release-manifests/releases/download/1.7.0.0/manifest-1.7.0.0.json.gz",
+    "size": 581465,
+    "sha256": "ffd2e6b373df1c8af7586caf26510ba33ff4bff52ef27d4f2f177157a081a246"
+   }
+  },
+  {
+   "ref": "1.7.0.1",
+   "ps_version": "1.7.0.1",
+   "edition": "community",
+   "published_at": "2016-11-22T10:33:04Z",
+   "upstream_url": "https://github.com/PrestaShop/PrestaShop/releases/download/1.7.0.1/prestashop_1.7.0.1.zip",
+   "file_count": 14951,
+   "zip": {
+    "name": "prestashop-1.7.0.1.zip",
+    "url": "https://github.com/librasoft-fr/prestashop-release-manifests/releases/download/1.7.0.1/prestashop-1.7.0.1.zip",
+    "size": 55426387,
+    "sha256": "d452a85b1a17567b66c8dcfba2c65c9457ed9df3cc8f05598db9eac1c6fc8382"
+   },
+   "manifest": {
+    "name": "manifest-1.7.0.1.json.gz",
+    "url": "https://github.com/librasoft-fr/prestashop-release-manifests/releases/download/1.7.0.1/manifest-1.7.0.1.json.gz",
+    "size": 491521,
+    "sha256": "cd04b69407df0c124b6214f2271e04f6d3549256cdb6cac9e69a4b4c050a6f8b"
+   }
+  },
+  {
+   "ref": "1.7.0.2",
+   "ps_version": "1.7.0.2",
+   "edition": "community",
+   "published_at": "2016-12-21T13:01:32Z",
+   "upstream_url": "https://github.com/PrestaShop/PrestaShop/releases/download/1.7.0.2/prestashop_1.7.0.2.zip",
+   "file_count": 14951,
+   "zip": {
+    "name": "prestashop-1.7.0.2.zip",
+    "url": "https://github.com/librasoft-fr/prestashop-release-manifests/releases/download/1.7.0.2/prestashop-1.7.0.2.zip",
+    "size": 55631336,
+    "sha256": "9f762be0282d913500853a300f3a442a8ab9312e016412fdae6dc9b82ff51d6f"
+   },
+   "manifest": {
+    "name": "manifest-1.7.0.2.json.gz",
+    "url": "https://github.com/librasoft-fr/prestashop-release-manifests/releases/download/1.7.0.2/manifest-1.7.0.2.json.gz",
+    "size": 491546,
+    "sha256": "ddf6294820713b03a01c1b074c3da2b4012671044965595e2f208fb7ac370116"
+   }
+  },
+  {
+   "ref": "1.7.0.3",
+   "ps_version": "1.7.0.3",
+   "edition": "community",
+   "published_at": "2016-12-21T13:04:29Z",
+   "upstream_url": "https://github.com/PrestaShop/PrestaShop/releases/download/1.7.0.3/prestashop_1.7.0.3.zip",
+   "file_count": 14966,
+   "zip": {
+    "name": "prestashop-1.7.0.3.zip",
+    "url": "https://github.com/librasoft-fr/prestashop-release-manifests/releases/download/1.7.0.3/prestashop-1.7.0.3.zip",
+    "size": 55440090,
+    "sha256": "8c0ee66dbbf410d0d37ce7197fbeb5be45f3a23cd2b238809ea4a6a86936221d"
+   },
+   "manifest": {
+    "name": "manifest-1.7.0.3.json.gz",
+    "url": "https://github.com/librasoft-fr/prestashop-release-manifests/releases/download/1.7.0.3/manifest-1.7.0.3.json.gz",
+    "size": 492103,
+    "sha256": "b52a4767e3af6cbabe7d07e1aa48aad63b18cf2137d138d86d26b250278af299"
+   }
+  },
+  {
+   "ref": "1.7.0.4",
+   "ps_version": "1.7.0.4",
+   "edition": "community",
+   "published_at": "2017-01-10T15:12:18Z",
+   "upstream_url": "https://github.com/PrestaShop/PrestaShop/releases/download/1.7.0.4/prestashop_1.7.0.4.zip",
+   "file_count": 14968,
+   "zip": {
+    "name": "prestashop-1.7.0.4.zip",
+    "url": "https://github.com/librasoft-fr/prestashop-release-manifests/releases/download/1.7.0.4/prestashop-1.7.0.4.zip",
+    "size": 55492501,
+    "sha256": "b1a45916c8f2d7e9fe9d8862c91b6240a9808e07ef340c9bbe5a1706c524a532"
+   },
+   "manifest": {
+    "name": "manifest-1.7.0.4.json.gz",
+    "url": "https://github.com/librasoft-fr/prestashop-release-manifests/releases/download/1.7.0.4/manifest-1.7.0.4.json.gz",
+    "size": 492103,
+    "sha256": "13c26a8310d747a6fd1460b5d39d7d6eb83e38aaaacba51cb088dd0c1c2d2185"
+   }
+  },
+  {
+   "ref": "1.7.0.5",
+   "ps_version": "1.7.0.5",
+   "edition": "community",
+   "published_at": "2017-02-13T14:58:28Z",
+   "upstream_url": "https://github.com/PrestaShop/PrestaShop/releases/download/1.7.0.5/prestashop_1.7.0.5.zip",
+   "file_count": 14978,
+   "zip": {
+    "name": "prestashop-1.7.0.5.zip",
+    "url": "https://github.com/librasoft-fr/prestashop-release-manifests/releases/download/1.7.0.5/prestashop-1.7.0.5.zip",
+    "size": 56082276,
+    "sha256": "56277f0aa3fa2370b7890b88be02d9eb1960190580c263ac34b66c3252ae7d44"
+   },
+   "manifest": {
+    "name": "manifest-1.7.0.5.json.gz",
+    "url": "https://github.com/librasoft-fr/prestashop-release-manifests/releases/download/1.7.0.5/manifest-1.7.0.5.json.gz",
+    "size": 492249,
+    "sha256": "2acd0b229b643d8aa4c26543eabecc010f368d7326013170e9ae59555c33c923"
+   }
+  },
+  {
+   "ref": "1.7.0.6",
+   "ps_version": "1.7.0.6",
+   "edition": "community",
+   "published_at": "2017-03-06T15:50:48Z",
+   "upstream_url": "https://github.com/PrestaShop/PrestaShop/releases/download/1.7.0.6/prestashop_1.7.0.6.zip",
+   "file_count": 14982,
+   "zip": {
+    "name": "prestashop-1.7.0.6.zip",
+    "url": "https://github.com/librasoft-fr/prestashop-release-manifests/releases/download/1.7.0.6/prestashop-1.7.0.6.zip",
+    "size": 56083540,
+    "sha256": "6915820a9345b3e08776731e936416326e78f6a1a797e1425ddbf1d8e37490cd"
+   },
+   "manifest": {
+    "name": "manifest-1.7.0.6.json.gz",
+    "url": "https://github.com/librasoft-fr/prestashop-release-manifests/releases/download/1.7.0.6/manifest-1.7.0.6.json.gz",
+    "size": 492380,
+    "sha256": "c92a2a1395717dcbe3ed12f307b61b4de73750bdfbbfaa8191a4608ff4e3d68f"
+   }
+  },
+  {
+   "ref": "1.7.1.0",
+   "ps_version": "1.7.1.0",
+   "edition": "community",
+   "published_at": "2017-04-03T13:02:21Z",
+   "upstream_url": "https://github.com/PrestaShop/PrestaShop/releases/download/1.7.1.0/prestashop_1.7.1.0.zip",
+   "file_count": 14565,
+   "zip": {
+    "name": "prestashop-1.7.1.0.zip",
+    "url": "https://github.com/librasoft-fr/prestashop-release-manifests/releases/download/1.7.1.0/prestashop-1.7.1.0.zip",
+    "size": 58237259,
+    "sha256": "349404e3239ed59b1554a3e5ff3a42042b5db3b4b67e4b03fe9ce389cff56b93"
+   },
+   "manifest": {
+    "name": "manifest-1.7.1.0.json.gz",
+    "url": "https://github.com/librasoft-fr/prestashop-release-manifests/releases/download/1.7.1.0/manifest-1.7.1.0.json.gz",
+    "size": 486863,
+    "sha256": "124ed15c5eb9c9e7402cb1996f47fadf446c494fabb521da302703e6fcc11f4c"
+   }
+  },
+  {
+   "ref": "1.7.1.1",
+   "ps_version": "1.7.1.1",
+   "edition": "community",
+   "published_at": "2017-04-20T07:29:27Z",
+   "upstream_url": "https://github.com/PrestaShop/PrestaShop/releases/download/1.7.1.1/prestashop_1.7.1.1.zip",
+   "file_count": 14573,
+   "zip": {
+    "name": "prestashop-1.7.1.1.zip",
+    "url": "https://github.com/librasoft-fr/prestashop-release-manifests/releases/download/1.7.1.1/prestashop-1.7.1.1.zip",
+    "size": 58264598,
+    "sha256": "6a80093f6ebbcfd897d216d60767d8ea40463f2c2725556043313adf52389a9c"
+   },
+   "manifest": {
+    "name": "manifest-1.7.1.1.json.gz",
+    "url": "https://github.com/librasoft-fr/prestashop-release-manifests/releases/download/1.7.1.1/manifest-1.7.1.1.json.gz",
+    "size": 487181,
+    "sha256": "3d973528d0b6f1aeb4f05850cbe3e446a6b7f4f45d002a241b80037de82303a2"
+   }
+  },
+  {
+   "ref": "1.7.1.2",
+   "ps_version": "1.7.1.2",
+   "edition": "community",
+   "published_at": "2017-06-07T11:53:28Z",
+   "upstream_url": "https://github.com/PrestaShop/PrestaShop/releases/download/1.7.1.2/prestashop_1.7.1.2.zip",
+   "file_count": 14573,
+   "zip": {
+    "name": "prestashop-1.7.1.2.zip",
+    "url": "https://github.com/librasoft-fr/prestashop-release-manifests/releases/download/1.7.1.2/prestashop-1.7.1.2.zip",
+    "size": 58340069,
+    "sha256": "c9130c2b5b217261a007fe04ca1ebf3b9d3ea9017af48e0ce2a7849eb673e837"
+   },
+   "manifest": {
+    "name": "manifest-1.7.1.2.json.gz",
+    "url": "https://github.com/librasoft-fr/prestashop-release-manifests/releases/download/1.7.1.2/manifest-1.7.1.2.json.gz",
+    "size": 487220,
+    "sha256": "f2de271d2db5cf04eeb5eca6dc5e4fb84a0209d64af95f80d43a743e8b20c378"
+   }
+  },
+  {
+   "ref": "1.7.2.0",
+   "ps_version": "1.7.2.0",
+   "edition": "community",
+   "published_at": "2017-07-20T13:35:59Z",
+   "upstream_url": "https://github.com/PrestaShop/PrestaShop/releases/download/1.7.2.0/prestashop_1.7.2.0.zip",
+   "file_count": 14879,
+   "zip": {
+    "name": "prestashop-1.7.2.0.zip",
+    "url": "https://github.com/librasoft-fr/prestashop-release-manifests/releases/download/1.7.2.0/prestashop-1.7.2.0.zip",
+    "size": 59376378,
+    "sha256": "4d9a172b2401479e3b87be6c84739bd1e33e8ad804f689da84b8e5ff4b9ffc5e"
+   },
+   "manifest": {
+    "name": "manifest-1.7.2.0.json.gz",
+    "url": "https://github.com/librasoft-fr/prestashop-release-manifests/releases/download/1.7.2.0/manifest-1.7.2.0.json.gz",
+    "size": 496765,
+    "sha256": "7a2514ccb573f66f88a5b31805a6b085998b9d581bfc895434b70ae667d71952"
+   }
+  },
+  {
+   "ref": "1.7.2.1",
+   "ps_version": "1.7.2.1",
+   "edition": "community",
+   "published_at": "2017-08-18T08:46:09Z",
+   "upstream_url": "https://github.com/PrestaShop/PrestaShop/releases/download/1.7.2.1/prestashop_1.7.2.1.zip",
+   "file_count": 14880,
+   "zip": {
+    "name": "prestashop-1.7.2.1.zip",
+    "url": "https://github.com/librasoft-fr/prestashop-release-manifests/releases/download/1.7.2.1/prestashop-1.7.2.1.zip",
+    "size": 59434152,
+    "sha256": "27fbf4e7ce64f55f07df0d5a538ee691bb60cc228da6e12f83831c6e629a2477"
+   },
+   "manifest": {
+    "name": "manifest-1.7.2.1.json.gz",
+    "url": "https://github.com/librasoft-fr/prestashop-release-manifests/releases/download/1.7.2.1/manifest-1.7.2.1.json.gz",
+    "size": 496747,
+    "sha256": "9cae5cd0122c2555e0ac0293ae3d6c72f0d053eebaae1c3d28676d66b4daadd8"
+   }
+  },
+  {
+   "ref": "1.7.2.2",
+   "ps_version": "1.7.2.2",
+   "edition": "community",
+   "published_at": "2017-08-31T10:14:04Z",
+   "upstream_url": "https://github.com/PrestaShop/PrestaShop/releases/download/1.7.2.2/prestashop_1.7.2.2.zip",
+   "file_count": 14893,
+   "zip": {
+    "name": "prestashop-1.7.2.2.zip",
+    "url": "https://github.com/librasoft-fr/prestashop-release-manifests/releases/download/1.7.2.2/prestashop-1.7.2.2.zip",
+    "size": 59619341,
+    "sha256": "9ae63a6ba0cbe4618db77c7bcbd403617252b9f9c1545997acc763d83f4bc0fd"
+   },
+   "manifest": {
+    "name": "manifest-1.7.2.2.json.gz",
+    "url": "https://github.com/librasoft-fr/prestashop-release-manifests/releases/download/1.7.2.2/manifest-1.7.2.2.json.gz",
+    "size": 497255,
+    "sha256": "d3bddc9e491b4efd8bf981c3b0234108f6a82a8a3ca760f9284b03100cd2390c"
+   }
+  },
+  {
+   "ref": "1.7.2.3",
+   "ps_version": "1.7.2.3",
+   "edition": "community",
+   "published_at": "2017-10-09T11:35:44Z",
+   "upstream_url": "https://github.com/PrestaShop/PrestaShop/releases/download/1.7.2.3/prestashop_1.7.2.3.zip",
+   "file_count": 14904,
+   "zip": {
+    "name": "prestashop-1.7.2.3.zip",
+    "url": "https://github.com/librasoft-fr/prestashop-release-manifests/releases/download/1.7.2.3/prestashop-1.7.2.3.zip",
+    "size": 59627149,
+    "sha256": "5ea2b3a78c3af39e98cf1fb6cee7e2cf94bfc8fa28e1bed047ce9af8e49e51da"
+   },
+   "manifest": {
+    "name": "manifest-1.7.2.3.json.gz",
+    "url": "https://github.com/librasoft-fr/prestashop-release-manifests/releases/download/1.7.2.3/manifest-1.7.2.3.json.gz",
+    "size": 497669,
+    "sha256": "591a5fee8a89de113fa37ff3f77082bd5ddec17a290f4cfe3029285e4bdcfb12"
+   }
+  },
+  {
+   "ref": "1.7.2.4",
+   "ps_version": "1.7.2.4",
+   "edition": "community",
+   "published_at": "2017-10-24T11:20:39Z",
+   "upstream_url": "https://github.com/PrestaShop/PrestaShop/releases/download/1.7.2.4/prestashop_1.7.2.4.zip",
+   "file_count": 14904,
+   "zip": {
+    "name": "prestashop-1.7.2.4.zip",
+    "url": "https://github.com/librasoft-fr/prestashop-release-manifests/releases/download/1.7.2.4/prestashop-1.7.2.4.zip",
+    "size": 59625556,
+    "sha256": "0032ddcfe60b7af14a92763d318d15be63d7d28999e8ce72829f096a43d9bc28"
+   },
+   "manifest": {
+    "name": "manifest-1.7.2.4.json.gz",
+    "url": "https://github.com/librasoft-fr/prestashop-release-manifests/releases/download/1.7.2.4/manifest-1.7.2.4.json.gz",
+    "size": 497665,
+    "sha256": "2500d8a49b65250b424a3431953f4c7ca0dd347a176d8660e2a1a0eda63e7893"
+   }
+  },
+  {
+   "ref": "1.7.2.5",
+   "ps_version": "1.7.2.5",
+   "edition": "community",
+   "published_at": "2018-02-27T16:33:38Z",
+   "upstream_url": "https://github.com/PrestaShop/PrestaShop/releases/download/1.7.2.5/prestashop_1.7.2.5.zip",
+   "file_count": 14953,
+   "zip": {
+    "name": "prestashop-1.7.2.5.zip",
+    "url": "https://github.com/librasoft-fr/prestashop-release-manifests/releases/download/1.7.2.5/prestashop-1.7.2.5.zip",
+    "size": 59759359,
+    "sha256": "1bf37f4feb86de08e7e287aec32f6843f98b35fd978f5efdce01c946b8ef8abc"
+   },
+   "manifest": {
+    "name": "manifest-1.7.2.5.json.gz",
+    "url": "https://github.com/librasoft-fr/prestashop-release-manifests/releases/download/1.7.2.5/manifest-1.7.2.5.json.gz",
+    "size": 499402,
+    "sha256": "ac7f9c4c60bc972bc7b263eb77b31b18246192b17881dd1cb5ff7a74c367259b"
+   }
+  },
+  {
+   "ref": "1.7.3.0",
+   "ps_version": "1.7.3.0",
+   "edition": "community",
+   "published_at": "2018-02-28T09:28:21Z",
+   "upstream_url": "https://github.com/PrestaShop/PrestaShop/releases/download/1.7.3.0/prestashop_1.7.3.0.zip",
+   "file_count": 15357,
+   "zip": {
+    "name": "prestashop-1.7.3.0.zip",
+    "url": "https://github.com/librasoft-fr/prestashop-release-manifests/releases/download/1.7.3.0/prestashop-1.7.3.0.zip",
+    "size": 60369576,
+    "sha256": "439c5a4badf59dcb94f8f6c0913bb8cc877446eff5e37333fe80bf6ea3e03707"
+   },
+   "manifest": {
+    "name": "manifest-1.7.3.0.json.gz",
+    "url": "https://github.com/librasoft-fr/prestashop-release-manifests/releases/download/1.7.3.0/manifest-1.7.3.0.json.gz",
+    "size": 515695,
+    "sha256": "ba02abb6688ad3dfbdc3e5a6927cd4f7053fe90bc67f95a7bce84cab26c14a5e"
+   }
+  },
+  {
+   "ref": "1.7.3.1",
+   "ps_version": "1.7.3.1",
+   "edition": "community",
+   "published_at": "2018-04-09T14:19:34Z",
+   "upstream_url": "https://github.com/PrestaShop/PrestaShop/releases/download/1.7.3.1/prestashop_1.7.3.1.zip",
+   "file_count": 15375,
+   "zip": {
+    "name": "prestashop-1.7.3.1.zip",
+    "url": "https://github.com/librasoft-fr/prestashop-release-manifests/releases/download/1.7.3.1/prestashop-1.7.3.1.zip",
+    "size": 60391035,
+    "sha256": "a75a3ddc2e4c95e182f22ce11b24e88876559070616a2b832bd922b251205a7a"
+   },
+   "manifest": {
+    "name": "manifest-1.7.3.1.json.gz",
+    "url": "https://github.com/librasoft-fr/prestashop-release-manifests/releases/download/1.7.3.1/manifest-1.7.3.1.json.gz",
+    "size": 516350,
+    "sha256": "88e2fa44d373c694a352a1659398389e7d5db6df800885e4e5358916b9565933"
+   }
+  },
+  {
+   "ref": "1.7.3.2",
+   "ps_version": "1.7.3.2",
+   "edition": "community",
+   "published_at": "2018-05-03T08:54:41Z",
+   "upstream_url": "https://github.com/PrestaShop/PrestaShop/releases/download/1.7.3.2/prestashop_1.7.3.2.zip",
+   "file_count": 15411,
+   "zip": {
+    "name": "prestashop-1.7.3.2.zip",
+    "url": "https://github.com/librasoft-fr/prestashop-release-manifests/releases/download/1.7.3.2/prestashop-1.7.3.2.zip",
+    "size": 60407701,
+    "sha256": "056d8917f5ab552894b0e6e10e3abd48a2cdea78a71e883bc44e602b84ba5c43"
+   },
+   "manifest": {
+    "name": "manifest-1.7.3.2.json.gz",
+    "url": "https://github.com/librasoft-fr/prestashop-release-manifests/releases/download/1.7.3.2/manifest-1.7.3.2.json.gz",
+    "size": 517455,
+    "sha256": "6a65af73dffd542d908313c7fb61294202b1d5ba0f91ac2c1d7299dfa0b833f9"
+   }
+  },
+  {
+   "ref": "1.7.3.3",
+   "ps_version": "1.7.3.3",
+   "edition": "community",
+   "published_at": "2018-05-24T16:57:34Z",
+   "upstream_url": "https://github.com/PrestaShop/PrestaShop/releases/download/1.7.3.3/prestashop_1.7.3.3.zip",
+   "file_count": 15414,
+   "zip": {
+    "name": "prestashop-1.7.3.3.zip",
+    "url": "https://github.com/librasoft-fr/prestashop-release-manifests/releases/download/1.7.3.3/prestashop-1.7.3.3.zip",
+    "size": 60410119,
+    "sha256": "36797d4d69faf032ba42f3e86391e330cb13b286daf6be14001d1868835a6bea"
+   },
+   "manifest": {
+    "name": "manifest-1.7.3.3.json.gz",
+    "url": "https://github.com/librasoft-fr/prestashop-release-manifests/releases/download/1.7.3.3/manifest-1.7.3.3.json.gz",
+    "size": 517571,
+    "sha256": "0e381cf93acd2e2714e43bc39e0cb159738dbcf5b4cab35d01e5f6bad9e1bb58"
+   }
+  },
+  {
+   "ref": "1.7.3.4",
+   "ps_version": "1.7.3.4",
+   "edition": "community",
+   "published_at": "2018-06-27T11:01:34Z",
+   "upstream_url": "https://github.com/PrestaShop/PrestaShop/releases/download/1.7.3.4/prestashop_1.7.3.4.zip",
+   "file_count": 15414,
+   "zip": {
+    "name": "prestashop-1.7.3.4.zip",
+    "url": "https://github.com/librasoft-fr/prestashop-release-manifests/releases/download/1.7.3.4/prestashop-1.7.3.4.zip",
+    "size": 60410636,
+    "sha256": "a4bb106b3c94a2be624a75f918048daac9a735d9483c3ee6325921f212b58600"
+   },
+   "manifest": {
+    "name": "manifest-1.7.3.4.json.gz",
+    "url": "https://github.com/librasoft-fr/prestashop-release-manifests/releases/download/1.7.3.4/manifest-1.7.3.4.json.gz",
+    "size": 517575,
+    "sha256": "790deee5dafa29d75e318df93826aa7beb4e111d333f1df6ad4854f936a36382"
+   }
+  },
+  {
+   "ref": "1.7.4.0",
+   "ps_version": "1.7.4.0",
+   "edition": "community",
+   "published_at": "2018-07-03T14:05:24Z",
+   "upstream_url": "https://github.com/PrestaShop/PrestaShop/releases/download/1.7.4.0/prestashop_1.7.4.0.zip",
+   "file_count": 17369,
+   "zip": {
+    "name": "prestashop-1.7.4.0.zip",
+    "url": "https://github.com/librasoft-fr/prestashop-release-manifests/releases/download/1.7.4.0/prestashop-1.7.4.0.zip",
+    "size": 67823425,
+    "sha256": "7d906d9ab694b745e83e78af8c3a5f2b4570333b3bcc817eb6f600871068e15e"
+   },
+   "manifest": {
+    "name": "manifest-1.7.4.0.json.gz",
+    "url": "https://github.com/librasoft-fr/prestashop-release-manifests/releases/download/1.7.4.0/manifest-1.7.4.0.json.gz",
+    "size": 586092,
+    "sha256": "7683fcd459cd8520891166d9c7bba6b2fcdf9c1516fad7ed2e79438f826739bd"
+   }
+  },
+  {
+   "ref": "1.7.4.1",
+   "ps_version": "1.7.4.1",
+   "edition": "community",
+   "published_at": "2018-07-16T15:16:11Z",
+   "upstream_url": "https://github.com/PrestaShop/PrestaShop/releases/download/1.7.4.1/prestashop_1.7.4.1.zip",
+   "file_count": 17371,
+   "zip": {
+    "name": "prestashop-1.7.4.1.zip",
+    "url": "https://github.com/librasoft-fr/prestashop-release-manifests/releases/download/1.7.4.1/prestashop-1.7.4.1.zip",
+    "size": 67840046,
+    "sha256": "f449e6875b9a2345479e37359401c7c4010fdffca89dd1c4d626639e7eca37ab"
+   },
+   "manifest": {
+    "name": "manifest-1.7.4.1.json.gz",
+    "url": "https://github.com/librasoft-fr/prestashop-release-manifests/releases/download/1.7.4.1/manifest-1.7.4.1.json.gz",
+    "size": 586107,
+    "sha256": "a7b5a9b347c9b53f078c74fd1ca95c8d48c6b6e7d6a95c91dea1cc729ec21cfd"
+   }
+  },
+  {
+   "ref": "1.7.4.2",
+   "ps_version": "1.7.4.2",
+   "edition": "community",
+   "published_at": "2018-07-27T09:45:09Z",
+   "upstream_url": "https://github.com/PrestaShop/PrestaShop/releases/download/1.7.4.2/prestashop_1.7.4.2.zip",
+   "file_count": 17605,
+   "zip": {
+    "name": "prestashop-1.7.4.2.zip",
+    "url": "https://github.com/librasoft-fr/prestashop-release-manifests/releases/download/1.7.4.2/prestashop-1.7.4.2.zip",
+    "size": 68170647,
+    "sha256": "53cc08be336a856ffc0dccf5458acbce2e6436b4bb9212f880c6c192cfd9bb9a"
+   },
+   "manifest": {
+    "name": "manifest-1.7.4.2.json.gz",
+    "url": "https://github.com/librasoft-fr/prestashop-release-manifests/releases/download/1.7.4.2/manifest-1.7.4.2.json.gz",
+    "size": 594773,
+    "sha256": "4aee19f935c20c2662fba3b040b688e240ffe6613ffc341b8e7d490e72ea1254"
+   }
+  },
+  {
+   "ref": "1.7.4.3",
+   "ps_version": "1.7.4.3",
+   "edition": "community",
+   "published_at": "2018-10-03T11:30:44Z",
+   "upstream_url": "https://github.com/PrestaShop/PrestaShop/releases/download/1.7.4.3/prestashop_1.7.4.3.zip",
+   "file_count": 17605,
+   "zip": {
+    "name": "prestashop-1.7.4.3.zip",
+    "url": "https://github.com/librasoft-fr/prestashop-release-manifests/releases/download/1.7.4.3/prestashop-1.7.4.3.zip",
+    "size": 68155220,
+    "sha256": "d08ae23b78213399e9a9971609e89f8a094185e486a41d9b8e1335fa6cb6206b"
+   },
+   "manifest": {
+    "name": "manifest-1.7.4.3.json.gz",
+    "url": "https://github.com/librasoft-fr/prestashop-release-manifests/releases/download/1.7.4.3/manifest-1.7.4.3.json.gz",
+    "size": 594765,
+    "sha256": "927554d1ba53f2722e24f680e24ef1069baf6a4ea8f07e9e1d239e8c844fc8f3"
+   }
+  },
+  {
+   "ref": "1.7.4.4",
+   "ps_version": "1.7.4.4",
+   "edition": "community",
+   "published_at": "2018-11-07T13:22:52Z",
+   "upstream_url": "https://github.com/PrestaShop/PrestaShop/releases/download/1.7.4.4/prestashop_1.7.4.4.zip",
+   "file_count": 17625,
+   "zip": {
+    "name": "prestashop-1.7.4.4.zip",
+    "url": "https://github.com/librasoft-fr/prestashop-release-manifests/releases/download/1.7.4.4/prestashop-1.7.4.4.zip",
+    "size": 68175351,
+    "sha256": "42e6fb80f64654e1a997807669ac1cd8c36c76c58c74b031618ac96ff3c21dcf"
+   },
+   "manifest": {
+    "name": "manifest-1.7.4.4.json.gz",
+    "url": "https://github.com/librasoft-fr/prestashop-release-manifests/releases/download/1.7.4.4/manifest-1.7.4.4.json.gz",
+    "size": 595279,
+    "sha256": "2e61cf0b2ee598e2d9558cfad642a658b2cf6ae2287c42be2cad6cba8a91a6f4"
+   }
+  },
+  {
+   "ref": "1.7.5.0",
+   "ps_version": "1.7.5.0",
+   "edition": "community",
+   "published_at": "2018-12-17T15:38:29Z",
+   "upstream_url": "https://github.com/PrestaShop/PrestaShop/releases/download/1.7.5.0/prestashop_1.7.5.0.zip",
+   "file_count": 18650,
+   "zip": {
+    "name": "prestashop-1.7.5.0.zip",
+    "url": "https://github.com/librasoft-fr/prestashop-release-manifests/releases/download/1.7.5.0/prestashop-1.7.5.0.zip",
+    "size": 71352571,
+    "sha256": "4678f43d669de2d145464404ba77b5aa58ab603ca88f1f64f830ecd3bbd4877f"
+   },
+   "manifest": {
+    "name": "manifest-1.7.5.0.json.gz",
+    "url": "https://github.com/librasoft-fr/prestashop-release-manifests/releases/download/1.7.5.0/manifest-1.7.5.0.json.gz",
+    "size": 632299,
+    "sha256": "56632cb609a9b6a1f9592ceaebf6586b377205fa72c9f959edb051f5971bcb28"
+   }
   }
  ],
  "repository": "librasoft-fr/prestashop-release-manifests",
- "updated_at": "2026-12-07T20:50:27Z"
+ "updated_at": "2026-12-07T20:56:02Z"
 }
